@@ -50,7 +50,8 @@ Alongside my academic work, I have also gained practical experience in the softw
 
 - Model-Driven Engineering
 - AI for Software Engineering
-- Software Process (Method) Engineering
+- Digital Twins
+- Domain-Specific Languages
 - Software Architecture
 
 </section>
